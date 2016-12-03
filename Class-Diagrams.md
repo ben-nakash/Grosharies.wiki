@@ -1,0 +1,1 @@
+![](https://github.com/snir-sh/Grosharies/blob/master/Class%20Diagrams/Class.png?raw=true)
