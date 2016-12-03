@@ -17,28 +17,28 @@ Our project will allow multiple users to share a groceries list via web-applicat
 
 ### Relevant Pages
 
-[Team Page](https://github.com/snir-sh/Grosharies/wiki/Team)
+[Team Page](https://github.com/ben-nakash/Grosharies/wiki/Team)
 
-[Development Page](https://github.com/snir-sh/Grosharies/wiki/Development)
+[Development Page](https://github.com/ben-nakash/Grosharies/wiki/Development)
 
 [Idea Document](https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0)
 
-[Presentation](https://files.gitter.im/snir-sh/Grosharies/vYwm/Grosharies.pptx)
+[Presentation](https://files.gitter.im/ben-nakash/Grosharies/vYwm/Grosharies.pptx)
 
-[Inception Page](https://github.com/snir-sh/Grosharies/wiki/Inception)
+[Inception Page](https://github.com/ben-nakash/Grosharies/wiki/Inception)
 
-[User Manual](https://github.com/snir-sh/Grosharies/wiki/UserManual)
+[User Manual](https://github.com/ben-nakash/Grosharies/wiki/UserManual)
 
 [SRS](https://drive.google.com/open?id=0Bw4pM9sEqOAVUExYdDdBLWt2MDA&authuser=0)
 
-[SDS](https://github.com/snir-sh/Grosharies/wiki/SDS)
+[SDS](https://github.com/ben-nakash/Grosharies/wiki/SDS)
 
-[Class Diagrams](https://github.com/snir-sh/Grosharies/wiki/Class-Diagrams)
+[Class Diagrams](https://github.com/ben-nakash/Grosharies/wiki/Class-Diagrams)
 
-[CRC] (https://github.com/snir-sh/Grosharies/wiki/CRC)
+[CRC] (https://github.com/ben-nakash/Grosharies/wiki/CRC)
 
-[Deployment Diagrams] (https://github.com/snir-sh/Grosharies/wiki/Deployment-Diagrams)
+[Deployment Diagrams] (https://github.com/ben-nakash/Grosharies/wiki/Deployment-Diagrams)
 
-[Persistence] (https://github.com/snir-sh/Grosharies/wiki/Persistence)
+[Persistence] (https://github.com/ben-nakash/Grosharies/wiki/Persistence)
 
-[Sequence Diagrams] (https://github.com/snir-sh/Grosharies/wiki/Sequence-Diagrams)
+[Sequence Diagrams] (https://github.com/ben-nakash/Grosharies/wiki/Sequence-Diagrams)
