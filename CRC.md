@@ -1,0 +1,1 @@
+![](https://github.com/snir-sh/Grosharies/blob/master/CRC/CRCCARDS.PNG)
